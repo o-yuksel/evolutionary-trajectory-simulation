@@ -2,7 +2,7 @@
 
 A computational framework for exploring how developmental bias shapes evolutionary trajectories through mechanistic modeling of Gene Regulatory Networks (GRNs).
 
-![Animation Example](results/sample_animation.gif)
+![Animation Example](results/EvolutionaryRace.gif)
 
 ## 🎯 Overview
 
@@ -212,7 +212,7 @@ This implementation is based on the theoretical framework developed by:
 
 ## 📧 Contact
 
-For questions or collaboration opportunities, please open an issue or contact [your-email@example.com].
+For questions or collaboration opportunities, please open an issue or contact [ozguryuksel@live.com].
 
 ## 🌟 Citation
 
@@ -220,10 +220,10 @@ If you use this code in your research, please cite:
 
 ```bibtex
 @software{evolutionary_trajectory_sim,
-  author = {Your Name},
+  author = {Özgür Yüksel},
   title = {Evolutionary Trajectory Simulation with Gene Regulatory Networks},
   year = {2025},
-  url = {https://github.com/yourusername/evolutionary-trajectory-simulation}
+  url = {https://github.com/o-yuksel/evolutionary-trajectory-simulation}
 }
 ```
 
