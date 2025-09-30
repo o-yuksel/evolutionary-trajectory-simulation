@@ -1,0 +1,238 @@
+# ========================================
+# MATLAB Generated Files
+# ========================================
+
+# MATLAB autosave and backup files
+*.asv
+*.m~
+*~
+
+# MATLAB compiled files
+*.mex
+*.mexw32
+*.mexw64
+*.mexa64
+*.mexmaci64
+*.mex*
+
+# MATLAB data files (exclude example data)
+*.mat
+!examples/*.mat
+!results/example_data.mat
+
+# Simulink files
+*.slx.autosave
+*.slxc
+slprj/
+*.slxp
+
+# MATLAB code generation
+codegen/
+*.prj
+
+# MATLAB reports
+html/
+latex/
+
+# ========================================
+# Output Files (Keep Examples Only)
+# ========================================
+
+# Generated GIFs (keep sample results)
+*.gif
+!results/sample_animation.gif
+!results/*.gif
+
+# Generated images (keep sample results)
+*.png
+!results/*.png
+!assets/**/*.png
+!docs/images/*.png
+
+*.jpg
+*.jpeg
+!results/*.jpg
+!results/*.jpeg
+!assets/**/*.jpg
+!docs/images/*.jpg
+
+# Generated data files
+output/
+temp/
+cache/
+
+# ========================================
+# Operating System Files
+# ========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
+
+# ========================================
+# IDE and Editor Files
+# ========================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs (IntelliJ, PyCharm, etc.)
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*.swn
+.*.sw?
+Session.vim
+
+# Emacs
+\#*\#
+.\#*
+
+# Notepad++
+*.bak
+
+# ========================================
+# Version Control
+# ========================================
+
+# Git
+*.orig
+*.rej
+
+# SVN
+.svn/
+
+# Mercurial
+.hg/
+.hgignore
+.hgtags
+
+# ========================================
+# Documentation
+# ========================================
+
+# LaTeX temporary files
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# ========================================
+# Logs and Databases
+# ========================================
+
+*.log
+*.sql
+*.sqlite
+*.db
+
+# ========================================
+# Temporary and Cache Files
+# ========================================
+
+tmp/
+temp/
+*.tmp
+*.temp
+*.cache
+
+# ========================================
+# Large Files (Use Git LFS if needed)
+# ========================================
+
+# Uncomment if you have very large data files
+# *.h5
+# *.hdf5
+# large_data/
+
+# ========================================
+# Project-Specific
+# ========================================
+
+# Experimental runs (keep only curated results)
+experiments/runs/
+experiments/temp/
+
+# Local configuration (don't share personal settings)
+config_local.m
+params_local.m
+
+# Profiling and performance data
+profile_results/
+*.prof
+
+# ========================================
+# Package Managers (if using MATLAB packages)
+# ========================================
+
+# MATLAB Add-Ons
+resources/project/
+
+# ========================================
+# Security (Never commit these!)
+# ========================================
+
+# API keys and credentials
+*.key
+*.pem
+*.env
+secrets.m
+credentials.m
+
+# ========================================
+# Optional: Keep Directory Structure
+# ========================================
+
+# Keep empty directories by adding .gitkeep
+!**/.gitkeep
